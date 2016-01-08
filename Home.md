@@ -1,3 +1,6 @@
+This script will create a horizontal content slider of book covers, based on a Sierra RSS feed. Here is a working example:
+http://bendaigle.ohio5.org/dev/newbooks
+
 The new books widget works off of Sierra's RSS feeds. A couple things about Sierra's feeds:
 
 1. Feeds are based on a saved query so if you can create a list in Sierra, you can create a feed.
