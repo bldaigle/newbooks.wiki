@@ -7,44 +7,17 @@ Here's the full snippet.
 	<div id="newbooks"></div>
 
 	<script type="text/javascript">
-	$(document).ready(function() {
-		
-		var url = ''; // Add the URL for the Sierra RSS feed here between the quotes
-		
-		var container = '#newbooks';
-		
-		var getItems = 
-			$.ajax({
-		    	url: document.location.protocol + '//query.yahooapis.com/v1/public/yql?q=select%20*%20from%20xml%20where%20url%3D\'' + encodeURIComponent(url) + '\'&format=json&diagnostics=true&env=store%3A%2F%2Fdatatables.org%2Falltableswithkeys&callback=',
-		    	beforeSend: function() {
-		      		$(container).html('<div class="loading"><img srce="http://bendaigle.ohio5.org/dev/newbooks/img/loader.gif" /></div>');
-		    	},
-		    	dataType: 'json',
-		    	success: function(data) {
-		      		$.each(data.query.results.rss.channel.item, function(key, value){
-		      			var covers = value.description;
-		      			var catalogLink = value.link;
-		      			var bookTitle = value.title;
-		      			var shortTitle = $.trim(bookTitle).substring(0, 75) + '...';
-		      			var defaultCover = '<img src="http://bendaigle.ohio5.org/dev/newbooks/img/book-icon.png" />'
-		      			var thehtml = '<div class="coverArt"><a href='+catalogLink+'>'+defaultCover+'</a><div class="bookTitle"><a href="'+catalogLink+'">'+shortTitle+'</a></div>'+covers+'</div>';
-		        		$(container).append(thehtml);
-		      		});
-		    	},
-		    	error: function() {
-		      		$(container).html('<p>Oops! Try that again in a few moments.</p>');
-		    	}
-		  	});
+		$(document).ready(function() {
 
-		getItems.done(function(){
-			$(container).lightSlider({
-				pager: false,
-			});
-		});
+			// Load new books from the Sierra RSS feed and put them into the 'newbooks' container.
+			getNewBooks("ENTER YOUR SIERRA RSS FEED URL HERE BETWEEN QUOTES", "#newbooks");
 
-		$('head').append('<link rel="stylesheet" type="text/css" href="http://bendaigle.ohio5.org/dev/newbooks/css/lightslider.css" />');
-	});
+		    // Append stylesheet for the slider
+		    $('head').append('<link rel="stylesheet" type="text/css" href="http://bendaigle.ohio5.org/dev/newbooks/css/lightslider.css" />');
+	    });
 	</script>
 
-	<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.11.0/jquery.min.js"></script>		
+	<script type="text/javascript" language="javascript" src="http://bendaigle.ohio5.org/dev/newbooks/js/getNewBooks.js"></script>
 	<script type="text/javascript" language="javascript" src="http://bendaigle.ohio5.org/dev/newbooks/js/lightslider.js"></script>
+
+4. If you want to add multiple sliders to the same page, just update
