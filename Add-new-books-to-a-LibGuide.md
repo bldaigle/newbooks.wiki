@@ -1,6 +1,6 @@
 1. In LibGuides, within the box where you want to add the new books slider, click the Add/Order button and select Rich Text/HTML.
 2. Click the Source button.
-3. Paste in the code snippet below, making sure to add the URL for your Sierra RSS feed. For example, if your feed URL is http://consort.library.denison.edu/feeds/owunewbooks.xml, then the line below that reads `var url = ''` would be `var url = 'http://consort.library.denison.edu/feeds/owunewbooks.xml';`
+3. Paste in the code snippet below, making sure to add the URL for your Sierra RSS feed. For example, if your feed URL is http://consort.library.denison.edu/feeds/owunewbooks.xml, then the line below that begins with `getNewBooks` would read `getNewBooks("http://consort.library.denison.edu/feeds/owunewbooks.xml", "#newbooks");`
 
 Here's the full snippet.
 
