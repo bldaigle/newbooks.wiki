@@ -22,10 +22,13 @@ Here's the full snippet.
 
 If you want to add multiple sliders to the same page, just change `newbooks` to something else like `newbooks2`. Each slider needs to have a unique container name. So if I wanted to add another feed to the same page, the beginning of the snippet would change to this:
 
-	<div id="**newbooks2**"></div>
+	<div id="newbooks2"></div>
 
 	<script type="text/javascript">
 		$(document).ready(function() {
 
-			// Load new books from the Sierra RSS feed and put them into the 'newbooks' container.
-			getNewBooks("<ENTER YOUR SIERRA RSS FEED URL HERE BETWEEN QUOTES>", "**#newbooks2**");
+			// Load new books from the Sierra RSS feed and put them into the 'newbooks2' container.
+			getNewBooks("<ENTER YOUR SIERRA RSS FEED URL HERE BETWEEN QUOTES>", "#newbooks2");
+			...
+			... // Followed by the rest of the snippet.
+
