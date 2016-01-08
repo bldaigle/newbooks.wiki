@@ -1,7 +1,7 @@
 This script will create a horizontal content slider of book covers, based on a Sierra RSS feed. Here is a working example:
 http://bendaigle.ohio5.org/dev/newbooks
 
-The slider can be embedded into any webpage, or you could embed it into a [LibGuide](https://github.com/bldaigle/newbooks/wiki/Add-new-books-to-a-LibGuide).
+The slider can be embedded into any [webpage](https://github.com/bldaigle/newbooks/wiki/Add-new-books-to-any-web-page), or you could embed it into a [LibGuide](https://github.com/bldaigle/newbooks/wiki/Add-new-books-to-a-LibGuide).
 
 This slider works off of Sierra's RSS feeds. A couple things about Sierra's feeds:
 
