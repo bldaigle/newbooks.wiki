@@ -9,7 +9,7 @@ Then, create the following HTML div wherever you want to put the slider on your 
 
 	<div id="newbooks"></div>
 
-Finally, you'll need to call the getNewBooks function in a script block at the bottom of your page:
+Finally, call the getNewBooks function in a script block at the bottom of your page:
 
 	<script type="text/javascript">
 		$(document).ready(function() {
