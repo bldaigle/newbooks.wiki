@@ -20,7 +20,7 @@ Here's the full snippet.
 	<script type="text/javascript" language="javascript" src="http://bendaigle.ohio5.org/dev/newbooks/js/getNewBooks.js"></script>
 	<script type="text/javascript" language="javascript" src="http://bendaigle.ohio5.org/dev/newbooks/js/lightslider.js"></script>
 
-If you want to add multiple sliders to the same page, just change `newbooks` to something else like `newbooks2`. Each slider needs to have a unique container name. So if I wanted to add another feed to the same page, the beginning of the snippet would change to this:
+If you want to add [multiple sliders to the same page](http://libguides.owu.edu/newbooks), just change `newbooks` to something else like `newbooks2`. Each slider needs to have a unique container name. So if I wanted to add another feed to the same page, the beginning of the snippet would change to this:
 
 	<div id="newbooks2"></div>
 
