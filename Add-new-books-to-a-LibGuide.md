@@ -24,13 +24,13 @@ Here's the full snippet.
 
 If you want to add [multiple sliders to the same page](http://libguides.owu.edu/newbooks), create a new content box in the guide and just change `newbooks` to something else like `newbooks2` each time you paste this snippet (note that there are two places where you need to change this. One is in the `<div>` tag at the top. The other is within the getNewBooks function call). Each slider needs to have a unique container name. So if I wanted to add another feed to the same page, the beginning of the snippet would change to this:
 
-	<div id="newbooks2"></div>
+	<div id="**newbooks2**"></div>
 
 	<script type="text/javascript">
 		$(document).ready(function() {
 
 			// Load new books from the Sierra RSS feed and put them into the 'newbooks2' container.
-			getNewBooks("<ENTER YOUR SIERRA RSS FEED URL HERE BETWEEN QUOTES>", "#newbooks2");
+			getNewBooks("<ENTER YOUR SIERRA RSS FEED URL HERE BETWEEN QUOTES>", "**#newbooks2**");
 			...
 			... // Followed by the rest of the snippet.
 
