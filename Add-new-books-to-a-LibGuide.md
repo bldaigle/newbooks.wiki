@@ -13,12 +13,12 @@ Here's the full snippet.
 			getNewBooks("ENTER YOUR SIERRA RSS FEED URL HERE BETWEEN QUOTES", "#newbooks");
 
 		    // Append stylesheet for the slider
-		    $('head').append('<link rel="stylesheet" type="text/css" href="http://bendaigle.ohio5.org/dev/newbooks/css/lightslider.css" />');
+		    $('head').append('<link rel="stylesheet" type="text/css" href="https://bendaigle.ohio5.org/dev/newbooks/css/lightslider.css" />');
 	    });
 	</script>
 
-	<script type="text/javascript" language="javascript" src="http://bendaigle.ohio5.org/dev/newbooks/js/getNewBooks.js"></script>
-	<script type="text/javascript" language="javascript" src="http://bendaigle.ohio5.org/dev/newbooks/js/lightslider.js"></script>
+	<script type="text/javascript" language="javascript" src="https://bendaigle.ohio5.org/dev/newbooks/js/getNewBooks.js"></script>
+	<script type="text/javascript" language="javascript" src="https://bendaigle.ohio5.org/dev/newbooks/js/lightslider.js"></script>
 
 **NOTE:** As of January 2016, you will notice that after saving the new box, you will not see the widget while logged in as an admin. However, if you preview the guide, you will see the functioning widget. I believe this is due to a conflict between a script on the admin page with one of the scripts in the widget.
 
